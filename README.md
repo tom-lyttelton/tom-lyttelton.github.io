@@ -7,7 +7,7 @@ framework. Plain HTML and CSS served by GitHub Pages.
 
 | Path              | Purpose                                              |
 | ----------------- | ---------------------------------------------------- |
-| `index.html`      | Landing page: photo, position, research focus         |
+| `index.html`      | Landing page: photo, position, contact                |
 | `research.html`   | Papers, grouped by status, with links                 |
 | `styles.css`      | All styling, light and dark theme                     |
 | `assets/CV.pdf`   | Generated — do not edit by hand (see below)           |
